@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "328945960251",
+    "project_id": "mobile-nc-b7ab5",
+    "storage_bucket": "mobile-nc-b7ab5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328945960251:android:26f59249050bf1abd8631e",
+        "android_client_info": {
+          "package_name": "com.example.app_tuan_01"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9KQ9fn4Bk9K-QaVtBKvfvVuEVUhj36wY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

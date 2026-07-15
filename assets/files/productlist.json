@@ -1,0 +1,96 @@
+{
+    "data":
+    [    
+        
+        {
+            "id": 1,
+            "name": "Mercury V60 - Onyx Crystal",
+            "price": 3500000,
+            "img": "gs_v60_onyx_crystal.png",
+            "des": "Gravastar",
+            "catId": 1 
+        },
+        {
+            "id": 2,
+            "name": "Mercury V75 Pro - Iron Purple",
+            "price": 6300000,
+            "img": "gs_v75_pro.png",
+            "des": "Gravastar",
+            "catId": 1 
+        },
+        {
+            "id": 3,
+            "name": "Mercury K1 Pro Special Edition - Cyberpunk",
+            "price": 5300000,
+            "img": "gs_k1_pro.png",
+            "des": "Gravastar",
+            "catId": 1 
+        },
+        {
+            "id": 4,
+            "name": "Mercury V60 Pro Deluxe Edition",
+            "price": 5800000,
+            "img": "gs_v60_pro.png",
+            "des": "Gravastar",
+            "catId": 1 
+        },
+        {
+            "id": 5,
+            "name": "Mercury V60 - Crystal Rose",
+            "price": 3500000,
+            "img": "gs_v60_rose.png",
+            "des": "Gravastar",
+            "catId": 1 
+        },
+        {
+            "id": 1,
+            "name": "ATK RS7 Turbo Semi-Aluminum Esports Hall Effect Keyboard",
+            "price": 3500000,
+            "img": "atk_rs7.png",
+            "des": "ATK",
+            "catId": 2 
+        },
+        {
+            "id": 2,
+            "name": "ATK RS6 Air Esports Hall Effect Keyboard",
+            "price": 2400000,
+            "img": "atk_rs6_air.png",
+            "des": "ATK",
+            "catId": 2 
+        },
+        {
+            "id": 3,
+            "name": "ATK A98 Pro Wireless Mechanical Gaming Keyboard",
+            "price": 1900000,
+            "img": "atk_a98_pro.png",
+            "des": "ATK",
+            "catId": 2 
+        },
+        {
+            "id": 1,
+            "name": "AKKO YU01 White Jade (RGB / Hotswap / Piano Pro SW/ Multi-mode)",
+            "price": 3390000,
+            "img": "akko_yu01.png",
+            "des": "Akko",
+            "catId": 4      
+        },
+        {
+            "id": 2,
+            "name": "AKKO MU01 Autumn (Hotswap,RGB / Multi-Modes/ Akko X TTC Demon Switch)",
+            "price": 3290000,
+            "img": "akko_mu01.png",
+            "des": "Akko",
+            "catId": 4      
+        },
+        {
+            "id": 3,
+            "name": "AKKO Ray68 Misty Purple & White",
+            "price": 1790000,
+            "img": "akko_ray68.png",
+            "des": "Akko",
+            "catId": 4      
+        }
+        
+
+    ]
+}
